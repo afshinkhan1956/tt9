@@ -40,7 +40,7 @@ jobs:
         run: ./gradlew lint
 
       - name: Build APK
-          run: ./gradlew assembleLiteDebug assembleFullDebug
+        run: ./gradlew assembleLiteDebug assembleFullDebug
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
