@@ -32,7 +32,6 @@ jobs:
       run: ./gradlew buildDefinition buildDictionaryDownloads
     - name: Copy Downloads
       run: ./gradlew copyDownloadsToAssets
-  
       - name: Lint
         run: ./gradlew lint
 
