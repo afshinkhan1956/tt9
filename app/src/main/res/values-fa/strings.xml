@@ -53,8 +53,7 @@
 <string name="pref_auto_capitals_after_newline">بزرگ‌کردن خودکار حرف اول هر خط</string>
 <string name="pref_auto_capitals_after_newline_summary">ابتدای هر خط را با حرف بزرگ شروع می‌کند؛ حتی اگر خط در میانهٔ جمله باشد.</string>
 <string name="pref_auto_mind_reading">پیش‌بینی هوشمند</string>
-<string name="pref_auto_mind_reading_summary">تنظیم پیش‌بینی واژهٔ بعدی. در دستگاه‌های ضعیف ممکن است تایپ را کند و مصرف باتری را بیشتر کند.</string>
-<string name="pref_auto_mind_reading">پیش‌بینی هوشمند</string>
+
 <string name="pref_auto_mind_reading_summary">تنظیم پیش‌بینی واژهٔ بعدی. در دستگاه‌های ضعیف ممکن است تایپ را کند و مصرف باتری را بیشتر کند.</string>
 <string name="pref_auto_mind_reading_guess">پیش‌بینی واژهٔ بعدی</string>
 <string name="pref_auto_mind_reading_guess_summary">پیش از شروع تایپ، واژه‌های احتمالی بعدی را نشان می‌دهد. (در همهٔ زبان‌ها موجود نیست)</string>
